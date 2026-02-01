@@ -44,10 +44,8 @@ jspm_packages/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -64,3 +62,4 @@ Thumbs.db
 # Logs
 logs
 *.log
+config.bat
