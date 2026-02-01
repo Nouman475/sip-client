@@ -4,8 +4,8 @@
   "description": "SIP Client for registering extension with Yeastar PBX",
   "main": "sip-register.js",
   "scripts": {
-    "start": "node sip-register.js",
-    "dev": "nodemon sip-register.js"
+    "start": "node init && node sip-register.js",
+    "dev": "node init && nodemon sip-register.js"
   },
   "dependencies": {
     "sip": "^0.0.6"
